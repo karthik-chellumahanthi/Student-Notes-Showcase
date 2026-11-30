@@ -1,7 +1,5 @@
 # 📚 Student Notes
 
-> Your Academic World, Organized in One Place.
-
 [![Google Play](https://img.shields.io/badge/Google%20Play-Live-brightgreen?logo=googleplay)](https://play.google.com/store/apps/details?id=com.karthik.studentnotes)
 ![Flutter](https://img.shields.io/badge/Flutter-Framework-02569B?logo=flutter)
 ![Dart](https://img.shields.io/badge/Dart-Language-0175C2?logo=dart)
