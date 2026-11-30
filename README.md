@@ -162,8 +162,6 @@ Student Notes is built using modern mobile application development and cloud tec
 - Hive
 - AES-256 encryption
 
-*Technology and implementation details should be verified against the current production code before being treated as an exhaustive implementation inventory.*
-
 ---
 
 ## 🏗️ Project Architecture
