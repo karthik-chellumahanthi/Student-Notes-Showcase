@@ -132,7 +132,6 @@ Student Notes uses Firebase and Cloudflare infrastructure to manage application 
 
 **Cloud Storage Bucket:**
 
-`student-notes-submissions`
 
 The application uses a combination of database services and object storage to organize academic resources.
 
